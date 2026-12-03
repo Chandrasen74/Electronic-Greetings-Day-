@@ -3,8 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Electronic-Greetings-Day-/  
 **Repository:** https://github.com/Chandrasen74/Electronic-Greetings-Day-
 
+![Demo GIF of Electronic-Greetings-Day-](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Electronic-Greetings-Day-](screenshot.png)
 
+
+</details>
 ## Overview
 `Electronic-Greetings-Day-` is a HTML/CSS/JavaScript project.
 - **Primary language:** CSS
